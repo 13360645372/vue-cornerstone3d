@@ -11,6 +11,8 @@ import { RouterLink, RouterView } from 'vue-router'
       <nav>
         <RouterLink to="/">Home</RouterLink>
         <RouterLink to="/about">About</RouterLink>
+        <RouterLink to="/local">本地DICOM</RouterLink>
+        <RouterLink to="/folder">文件夹DICOM</RouterLink>
       </nav>
     </div>
   </header>

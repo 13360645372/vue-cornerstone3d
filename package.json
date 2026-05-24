@@ -22,7 +22,8 @@
     "dicom-parser": "1.8.21",
     "dicomweb-client": "0.11.2",
     "vue": "^3.5.12",
-    "vue-router": "^4.4.5"
+    "vue-router": "^4.4.5",
+    "yarn": "^1.22.22"
   },
   "devDependencies": {
     "@originjs/vite-plugin-commonjs": "^1.0.3",
